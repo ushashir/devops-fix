@@ -2,7 +2,7 @@
 
 A Flask app behind nginx, using Redis (hit counter) and Postgres.
 
-## Run
+## Run!
 
 ```bash
 docker compose up -d --build
